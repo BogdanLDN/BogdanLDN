@@ -1,4 +1,4 @@
-# Hi, I'm Bohdan Holik 👋
+# Hi, I'm Bohdan Holik(Богдан Голік) 👋
 
 **Head of Product @ [Futurra Group](https://futurragroup.com)** · Scaling global digital products, P&L & revenue growth · Kyiv, Ukraine
 
