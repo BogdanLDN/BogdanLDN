@@ -13,6 +13,6 @@ With an engineering background (evolving from .NET Developer and Technical Lead 
 
 #### 🔗 Connect & Profiles:
 
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-- **DOU Profile:** [https://dou.ua](https://dou.ua)
-- **Interview (Futurra Playbook):** [Watch on YouTube](https://youtube.com)
+- **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/bohdan-holik)
+- **DOU Profile:** [https://dou.ua](https://dou.ua/users/bohdan-holik)
+- **Interview:** [Watch on YouTube](https://www.youtube.com/watch?v=Rb9A8fqSeRk)
