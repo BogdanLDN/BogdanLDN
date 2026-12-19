@@ -1,18 +1,30 @@
-### Hi there, I'm Bohdan Holik 👋
+# Hi, I'm Bohdan Holik 👋
 
-**Head of Product at [Futurra Group](https://futurragroup.com)** — leading product strategy, P&L ownership, and business scaling for global high-load digital products.
+**Head of Product @ [Futurra Group](https://futurragroup.com)** · Scaling global digital products, P&L & revenue growth · Kyiv, Ukraine
 
-With an engineering background (evolving from .NET Developer and Technical Lead to Head of Product), I bridge deep technical architecture with unit economics, monetization, and sustainable revenue growth.
+I own product strategy, P&L and business scaling for a flagship global consumer product with a **top-3 market position in Asia**.
 
-#### 🚀 Core Leadership & Business Focus:
+My engineering roots help me turn business goals into products that scale. I care most about unit economics, sustainable revenue growth and teams that own their results.
 
-- **Business & P&L Ownership:** Driving end-to-end product profitability and scaling flagship consumer products to top-3 market positions in Asia.
-- **Product Strategy & Growth:** Identifying high-leverage user acquisition channels, organic ecosystems, and AI-driven growth loops.
-- **High-Load & Tech Execution:** Aligning system architecture and R&D velocity with measurable business KPIs.
-- **Team Leadership:** Building and mentoring autonomous cross-functional teams across product, engineering, and growth.
+## What I focus on
 
-#### 🔗 Connect & Profiles:
+- **P&L & monetization**: unit economics, revenue growth and profitability across international markets.
+- **Product & growth strategy**: finding the acquisition and retention channels that move the business, backed by data and fast experiments.
+- **Scaling**: taking products from a strong position to market leadership without losing speed.
+- **Leadership**: building and mentoring cross-functional teams across product, engineering, analytics and growth.
 
-- **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/bohdan-holik)
-- **DOU Profile:** [https://dou.ua](https://dou.ua/users/bohdan-holik)
-- **Interview:** [Watch on YouTube](https://www.youtube.com/watch?v=Rb9A8fqSeRk)
+## Path
+
+- **Head of Product**, Futurra Group · Jun 2026 – now
+- **Technical Lead**, Futurra Group · 2025 – 2026
+- **Developer**, Futurra Group and EPICENTR · 2020 – 2025
+
+## 🎙 Interview
+
+[Playbook: 10 years of Futurra, a conversation with Bohdan Holik](https://www.youtube.com/watch?v=Rb9A8fqSeRk) (in Ukrainian)
+
+## Find me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bohdan--holik-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bohdan-holik)
+[![DOU](https://img.shields.io/badge/DOU-bohdan--holik-222222)](https://dou.ua/users/bohdan-holik/)
+[![YouTube](https://img.shields.io/badge/YouTube-Interview-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Rb9A8fqSeRk)
