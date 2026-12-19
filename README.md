@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi there, I'm Bohdan Holik 👋
 
-<!--
-**BogdanLDN/BogdanLDN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Head of Product at Futurra Group — leading product strategy, P&L ownership, and business scaling for global high-load digital products.
+With an engineering background (evolving from .NET Developer and Technical Lead to Head of Product), I bridge deep technical architecture with unit economics, monetization, and sustainable revenue growth.
 
-Here are some ideas to get you started:
+🚀 Core Leadership & Business Focus:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Business & P&L Ownership: Driving end-to-end product profitability and scaling flagship consumer products to top-3 market positions in Asia.
+• Product Strategy & Growth: Identifying high-leverage user acquisition channels, organic ecosystems, and AI-driven growth loops.
+• High-Load & Tech Execution: Aligning system architecture and R&D velocity with measurable business KPIs.
+• Team Leadership: Building and mentoring autonomous cross-functional teams across product, engineering, and growth.
+
+🔗 Connect & Profiles:
+
+• LinkedIn: linkedin.com/in/bohdan-holik
+• DOU Profile: dou.ua/users/bohdan-holik
+• Interview (Futurra Playbook): Watch on YouTube
