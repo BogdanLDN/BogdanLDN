@@ -1,6 +1,6 @@
 ### Hi there, I'm Bohdan Holik 👋
 
-**Head of Product at [Futurra Group](https://futurra.group)** — leading product strategy, P&L ownership, and business scaling for global high-load digital products.
+**Head of Product at [Futurra Group](https://futurragroup.com)** — leading product strategy, P&L ownership, and business scaling for global high-load digital products.
 
 With an engineering background (evolving from .NET Developer and Technical Lead to Head of Product), I bridge deep technical architecture with unit economics, monetization, and sustainable revenue growth.
 
